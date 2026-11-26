@@ -1,5 +1,9 @@
-## Hi there 👋
+## Althani-Lab
 
+Hi there 👋, welcome to my lab! 
+
+- 💻 I'm currently learning DevOps Tech Stacks from the foundational concepts to advance tools.
+  
 <!--
 **Althani-Lab/Althani-Lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
